@@ -1,0 +1,30 @@
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+body { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+
+.reaction-icon {
+  color: #ffffff !important;
+  line-height: 1 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 0 8px rgba(0, 0, 0, 0.25);
+  -webkit-text-stroke: 0.35px rgba(0, 0, 0, 0.35);
+}
+
+.reaction-icon::before {
+  line-height: 1 !important;
+}
+
+.bot-reply svg,
+.bot-reply i {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.15em;
+  margin: 0 2px;
+}
+
+form[data-reply="true"] > div:nth-of-type(2), form[data-reply="true"] select { display: none; }
