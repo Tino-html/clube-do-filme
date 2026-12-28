@@ -1,4 +1,4 @@
-const URL_API = 'COLE_AQUI_O_SEU_LINK_EXEC';
+const URL_API = 'https://script.google.com/macros/s/AKfycbwPl2hHDRVUEQIaiHXV2jgpsxGjzcoRRvwndkhbDrb-3jI4-hJsaooDuZNdqYLl_Wow/exec';
 
 function runner(ok = () => {}, fail = console.error) {
   return new Proxy({}, {
